@@ -9,4 +9,4 @@ I am a **Class 9 student at Jayshree Periwal High School (JPHS) in Jaipur** and 
 
 ### 🌐 Connect & Portfolio
 - **Official Website:** [Darsh Jain](https://sites.google.com/view/darshjain-jphs/home)
-- **Medium:** [@darshjain40762](https://medium.com/@darshjain-jphs)
+- **Medium:** [@darshjain-jphs](https://medium.com/@darshjain-jphs)
